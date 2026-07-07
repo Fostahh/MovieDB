@@ -8,7 +8,8 @@
 import Foundation
 import MovieDBDataLayer
 
-class ListMovieInteractor: ListMoviePresenterToInteractor {
+@MainActor
+final class ListMovieInteractor: ListMoviePresenterToInteractor {
     
     weak var presenter: ListMovieInteractorToPresenter?
     

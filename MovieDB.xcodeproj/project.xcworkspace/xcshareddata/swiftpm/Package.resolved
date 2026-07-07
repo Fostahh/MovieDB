@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Fostahh/MovieDBDataLayer",
       "state" : {
-        "revision" : "0bc2236263fb2e4a057638b50cf66f5d701517a6",
-        "version" : "1.2.0"
+        "revision" : "7cebe84773dfd335e4574e5974c169af6878ec3e",
+        "version" : "1.3.0"
       }
     }
   ],
